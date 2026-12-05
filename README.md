@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # ShopLedger
 
 A retail billing and inventory management application focused on reliable checkout, GST calculations, order history, customer credit tracking, and stock management.
@@ -109,9 +108,12 @@ npm test
 
 Clone the repository:
 
+### Installation
+
+Clone the repository:
+
 ```bash
-git clone <your-github-repository-url>
-```
+git clone https://github.com/Abirami-02/ShopLedger-Codex-Workshop.git
 
 Navigate into the project:
 
@@ -169,7 +171,5 @@ The project was provided as a workshop codebase, and the assigned tickets were a
 ---
 
 *Built and tested as part of a hands-on software debugging and problem-solving exercise.*
-=======
-# ShopLedger-Codex-Workshop
-A retail management application improved through the Codex Workshop Bug-Fix Challenge, featuring GST invoice reconciliation, accurate order history and customer settlements, and reliable inventory management with regression testing.
->>>>>>> 572f1cffa3d946297bcdce37dfdec215a3daa810
+
+
